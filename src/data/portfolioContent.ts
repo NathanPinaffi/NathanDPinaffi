@@ -4,6 +4,8 @@ import amherstLogo from '../assets/logos/amherst.webp'
 import princetonLogo from '../assets/logos/princeton.webp'
 import brownLogo from '../assets/logos/brown.webp'
 import reedLogo from '../assets/logos/reed.webp'
+import mitLogo from '../assets/logos/mit.webp'
+import stetsonLogo from '../assets/logos/stetson.webp'
 
 /**
  * Todo o texto do site vive aqui.
@@ -131,13 +133,13 @@ export interface University {
 
 export const universities: University[] = [
   { name: 'Harvard', place: 'Cambridge, Massachusetts', at: [-71.12, 42.37], logo: harvardLogo },
-  { name: 'MIT', place: 'Cambridge, Massachusetts', at: [-71.09, 42.36] },
+  { name: 'MIT', place: 'Cambridge, Massachusetts', at: [-71.09, 42.36], logo: mitLogo },
   { name: 'Yale', place: 'New Haven, Connecticut', at: [-72.92, 41.32], logo: yaleLogo },
   { name: 'Amherst College', place: 'Amherst, Massachusetts', at: [-72.52, 42.37], logo: amherstLogo },
   { name: 'Princeton', place: 'Princeton, New Jersey', at: [-74.66, 40.34], logo: princetonLogo },
   { name: 'Brown', place: 'Providence, Rhode Island', at: [-71.4, 41.83], logo: brownLogo },
   { name: 'Reed College', place: 'Portland, Oregon', at: [-122.63, 45.48], logo: reedLogo },
-  { name: 'Stetson', place: 'DeLand, Florida', at: [-81.3, 29.04] },
+  { name: 'Stetson', place: 'DeLand, Florida', at: [-81.3, 29.04], logo: stetsonLogo },
 ]
 
 export const formulas = {
