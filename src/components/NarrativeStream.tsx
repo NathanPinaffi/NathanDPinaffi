@@ -116,12 +116,6 @@ export function NarrativeStream() {
             <PixelIcon name="heart" className="w-16" />
           </div>
           <p className="mt-5 max-w-xs text-base leading-relaxed text-balance text-mist lg:mt-8 lg:text-lg">{t(hero.intro)}</p>
-          <SprayLink
-            href="#projetos" onClick={(e) => { e.preventDefault(); scrollToId('projetos') }}
-            className="mt-6 self-start lg:mt-8" inner="h-14 gap-4 px-8 text-2xl lg:h-16 lg:px-10 lg:text-3xl"
-          >
-            {t(hero.cta)} <span aria-hidden="true">&gt;</span>
-          </SprayLink>
         </section>
 
         <section id="nathan" className={`${column} pt-[35svh] lg:pt-0`}>
