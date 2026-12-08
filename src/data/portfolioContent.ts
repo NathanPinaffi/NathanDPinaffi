@@ -177,6 +177,7 @@ export const unicamp = {
     'In ((2025)), I entered Physics at the University of Campinas. I’m [[still in the program]], between team, research and classroom.',
   ),
   note: l('do IF para a Unicamp', 'from IF to Unicamp'),
+  research: l('Aqui na Unicamp, eu estou [[pesquisando]]:', 'Here at Unicamp, I am [[researching]]:'),
   activities: [
     { icon: 'bolt', name: l('Júpiter, Baja Unicamp', 'Jupiter, Baja Unicamp'), detail: l('Participei da divisão de hidrogênio da equipe', 'I took part in the team’s hydrogen division') },
     { icon: 'integral', name: l('Geometria Diferencial e Relatividade Geral', 'Differential Geometry and General Relativity'), detail: l('Minhas áreas de pesquisa', 'My research areas') },

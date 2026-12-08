@@ -191,6 +191,11 @@ export function NarrativeStream() {
           <UnicampPhotos />
         </div>
 
+        {/* Abre as três áreas que vêm a seguir: geometria, relatividade e computação quântica. */}
+        <div id="pesquisa" className={`${passage} mb-8 lg:mb-0`}>
+          <p data-lead className="font-display text-2xl leading-snug font-medium text-balance sm:text-4xl"><Words>{t(unicamp.research)}</Words></p>
+        </div>
+
         <Beat>
           <Title>{t(story.geometry.title)}</Title>
           <Lead>{t(story.geometry.first)}</Lead>
