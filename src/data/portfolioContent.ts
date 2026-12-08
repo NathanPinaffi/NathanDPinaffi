@@ -28,11 +28,11 @@ export const nav = [
 
 export const hero = {
   lines: [l('Uma história', 'A story'), l('além dos bits', 'beyond the bits'), l('e das equações', 'and the equations')],
-  intro: l('Nathan Pinaffi estuda Física e Matemática na Unicamp.', 'Nathan Pinaffi studies Physics and Mathematics at Unicamp.'),
+  intro: l('Oi, eu sou o Nathan Pinaffi e estudo Física e Matemática na Unicamp.', 'Hi, I’m Nathan Pinaffi. I study Physics and Mathematics at Unicamp.'),
   cta: l('Ver projetos', 'See projects'),
   portraitAlt: l(
-    'Retrato de Nathan Pinaffi, que se desfaz em pixels e vira uma foto dele na infância',
-    'Portrait of Nathan Pinaffi, which breaks into pixels and becomes a photo of him as a child',
+    'Meu retrato, que se desfaz em pixels e vira uma foto minha na infância',
+    'My portrait, which breaks into pixels and becomes a photo of me as a child',
   ),
 }
 
@@ -40,21 +40,21 @@ export const story = {
   origin: {
     title: l('Antes das fórmulas, o céu', 'Before the formulas, the sky'),
     first: l(
-      'Nathan é uma pessoa autista e veio da [[escola pública]]. Desde criança enxerga ((padrões)) de um jeito singular, e foi no céu que encontrou os primeiros.',
-      'Nathan is autistic and came up through Brazilian [[public schools]]. Since childhood he has seen ((patterns)) in his own way, and the sky is where he found the first ones.',
+      'Sou uma pessoa autista e vim da [[escola pública]]. Desde criança enxergo ((padrões)) de um jeito só meu, e foi no céu que encontrei os primeiros.',
+      'I’m autistic and came up through Brazilian [[public schools]]. Since childhood I have seen ((patterns)) in my own way, and the sky is where I found the first ones.',
     ),
     second: l(
-      'Aos ((10 anos)), essa curiosidade pelo cosmos virou [[medalha]] na Olimpíada Brasileira de Astronomia e Astronáutica, a OBA.',
-      'At ((age 10)), that curiosity about the cosmos earned him [[a medal]] at the Brazilian Olympiad of Astronomy and Astronautics, the OBA.',
+      'Aos ((10 anos)), minha curiosidade pelo cosmos virou [[medalha]] na Olimpíada Brasileira de Astronomia e Astronáutica, a OBA.',
+      'At ((age 10)), my curiosity about the cosmos earned me [[a medal]] at the Brazilian Olympiad of Astronomy and Astronautics, the OBA.',
     ),
-    note: l('Nathan criança', 'Nathan as a child'),
+    note: l('eu, criança', 'me, as a child'),
     obaAlt: l('Logo da OBA, Olimpíada Brasileira de Astronomia e Astronáutica', 'Logo of OBA, the Brazilian Olympiad of Astronomy and Astronautics'),
   },
   systems: {
     title: l('Da pergunta ao sistema', 'From question to system'),
     first: l(
-      'Entender como as coisas funcionam pedia o passo seguinte: construir. Em ((2019)), Nathan entrou no Instituto Federal do Sul de Minas Gerais, o IFSULDEMINAS, para cursar o [[técnico em Informática]].',
-      'Understanding how things work called for the next step: building them. In ((2019)), Nathan entered the Federal Institute of Southern Minas Gerais, IFSULDEMINAS, to train as an [[IT technician]].',
+      'Eu queria entender como as coisas funcionam, e o passo seguinte era construir. Em ((2019)), entrei no Instituto Federal do Sul de Minas Gerais, o IFSULDEMINAS, para cursar o [[técnico em Informática]].',
+      'I wanted to understand how things work, and the next step was building them. In ((2019)), I entered the Federal Institute of Southern Minas Gerais, IFSULDEMINAS, to train as an [[IT technician]].',
     ),
     note: l('ideia → código → sistema', 'idea → code → system'),
     terminal: l(
@@ -87,8 +87,8 @@ export const story = {
   quantum: {
     title: l('Entre o zero e o um, uma esfera', 'Between zero and one, a sphere'),
     first: l(
-      'Nathan também é membro do [[Grupo de Computação Quântica]] da Unicamp. Um bit escolhe entre dois valores. Um qubit ocupa ((qualquer ponto)) da esfera de Bloch até ser medido.',
-      'Nathan is also a member of the [[Quantum Computing Group]] at Unicamp. A bit picks one of two values. A qubit can sit at ((any point)) on the Bloch sphere until it is measured.',
+      'Também sou membro do [[Grupo de Computação Quântica]] da Unicamp. Um bit escolhe entre dois valores. Um qubit ocupa ((qualquer ponto)) da esfera de Bloch até ser medido.',
+      'I’m also a member of the [[Quantum Computing Group]] at Unicamp. A bit picks one of two values. A qubit can sit at ((any point)) on the Bloch sphere until it is measured.',
     ),
     second: l(
       'É ali que a abstração matemática e a física fundamental se encontram: o estado é um vetor, e cada operação é [[uma rotação]].',
@@ -99,14 +99,14 @@ export const story = {
   horizon: {
     title: l('De Campinas para a próxima pergunta', 'From Campinas to the next question'),
     first: l(
-      'Nathan está se candidatando a [[bolsas de pesquisa]] nos Estados Unidos e ((aguarda)) as decisões de admissão.',
-      'Nathan is applying for [[research fellowships]] in the United States and is ((waiting)) for admission decisions.',
+      'Estou me candidatando a [[bolsas de pesquisa]] nos Estados Unidos e ((aguardando)) as decisões de admissão.',
+      'I’m applying for [[research fellowships]] in the United States and ((waiting)) for admission decisions.',
     ),
     second: l(
-      'O caminho que começou na escola pública brasileira agora busca a [[pesquisa de ponta]] em um ambiente internacional.',
-      'The path that began in a Brazilian public school now leads toward [[frontier research]] in an international setting.',
+      'Meu caminho começou na escola pública brasileira, e agora busco a [[pesquisa de ponta]] em um ambiente internacional.',
+      'My path began in a Brazilian public school, and now I’m aiming for [[frontier research]] in an international setting.',
     ),
-    list: l('Estas são algumas das universidades para as quais ele está se [[candidatando]].', 'These are some of the universities he is [[applying]] to.'),
+    list: l('Estas são algumas das universidades para as quais estou me [[candidatando]].', 'These are some of the universities I’m [[applying]] to.'),
     hint: l('Os números marcam cada campus no mapa. Escolha um para traçar a rota a partir de Campinas.', 'The numbers mark each campus on the map. Pick one to trace the route from Campinas.'),
     mapCountry: l('Estados Unidos', 'United States'),
     mapNortheast: l('Nordeste ampliado', 'Northeast, enlarged'),
@@ -152,8 +152,8 @@ export const formulas = {
 export const sisprova = {
   title: l('SisProva', 'SisProva'),
   first: l(
-    'Na pandemia, as aulas foram para a tela, e o Google Sala de Aula não tinha provas com banco de questões nem tempo marcado. Como [[bolsista]], Nathan criou o SisProva com outro aluno do curso, sob orientação de três professores.',
-    'During the pandemic, classes moved to the screen, and Google Classroom had no exams with question banks or time limits. On a [[scholarship]], Nathan built SisProva with a fellow student, guided by three teachers.',
+    'Na pandemia, as aulas foram para a tela, e o Google Sala de Aula não tinha provas com banco de questões nem tempo marcado. Como [[bolsista]], criei o SisProva com outro aluno do curso, sob orientação de três professores.',
+    'During the pandemic, classes moved to the screen, and Google Classroom had no exams with question banks or time limits. On a [[scholarship]], I built SisProva with a fellow student, guided by three teachers.',
   ),
   second: l(
     'O professor monta um banco de questões, e a plataforma sorteia uma prova com tempo marcado para cada aluno, dentro do Google Sala de Aula. Três professores a testaram com seis turmas.',
@@ -173,18 +173,18 @@ export const sisprova = {
 export const unicamp = {
   title: l('Unicamp', 'Unicamp'),
   first: l(
-    'Em ((2025)), Nathan entrou em Física na Universidade Estadual de Campinas. Ele [[ainda está no curso]], entre a equipe, a pesquisa e a sala de aula.',
-    'In ((2025)), Nathan entered Physics at the University of Campinas. He is [[still in the program]], between team, research and classroom.',
+    'Em ((2025)), entrei em Física na Universidade Estadual de Campinas. [[Ainda estou no curso]], entre a equipe, a pesquisa e a sala de aula.',
+    'In ((2025)), I entered Physics at the University of Campinas. I’m [[still in the program]], between team, research and classroom.',
   ),
   note: l('do IF para a Unicamp', 'from IF to Unicamp'),
   activities: [
-    { icon: 'bolt', name: l('Júpiter, Baja Unicamp', 'Jupiter, Baja Unicamp'), detail: l('Participou da divisão de hidrogênio da equipe', 'Took part in the team’s hydrogen division') },
-    { icon: 'integral', name: l('Geometria Diferencial e Relatividade Geral', 'Differential Geometry and General Relativity'), detail: l('Suas áreas de pesquisa', 'His research areas') },
-    { icon: 'cat', name: l('Grupo de Computação Quântica da Unicamp', 'Unicamp Quantum Computing Group'), detail: l('Membro do grupo', 'Group member') },
+    { icon: 'bolt', name: l('Júpiter, Baja Unicamp', 'Jupiter, Baja Unicamp'), detail: l('Participei da divisão de hidrogênio da equipe', 'I took part in the team’s hydrogen division') },
+    { icon: 'integral', name: l('Geometria Diferencial e Relatividade Geral', 'Differential Geometry and General Relativity'), detail: l('Minhas áreas de pesquisa', 'My research areas') },
+    { icon: 'cat', name: l('Grupo de Computação Quântica da Unicamp', 'Unicamp Quantum Computing Group'), detail: l('Sou membro do grupo', 'I’m a member of the group') },
   ],
   photos: {
-    sign: l('Nathan sentado sobre o letreiro da Unicamp, em um dia de sol', 'Nathan sitting on top of the Unicamp sign on a sunny day'),
-    card: l('Nathan segurando a carteira estudantil da Unicamp', 'Nathan holding his Unicamp student card'),
+    sign: l('Eu, sentado sobre o letreiro da Unicamp, em um dia de sol', 'Me sitting on top of the Unicamp sign on a sunny day'),
+    card: l('Eu, segurando minha carteira estudantil da Unicamp', 'Me holding my Unicamp student card'),
   },
 } as const
 
@@ -196,7 +196,7 @@ export interface Milestone {
   url?: string
 }
 
-export const milestonesIntro = l('Em três anos de IFSULDEMINAS, também vieram ((medalhas)).', 'Three years at IFSULDEMINAS also brought ((medals)).')
+export const milestonesIntro = l('Em três anos de IFSULDEMINAS, também ganhei ((medalhas)).', 'In three years at IFSULDEMINAS, I also won ((medals)).')
 
 export const milestones: Milestone[] = [
   { year: '2019', name: l('Entrada no IFSULDEMINAS', 'Entered IFSULDEMINAS'), detail: l('Curso técnico em Informática', 'IT technician program') },
@@ -212,8 +212,8 @@ export const milestones: Milestone[] = [
 export const enem = {
   title: l('940 na redação do Enem', '940 on the Enem essay'),
   first: l(
-    'Nem só de código e cálculo se faz essa história. Em [[2024]], Nathan tirou ((940)) na redação do Enem, o exame nacional que abre as portas das universidades brasileiras. O tema foi a valorização da herança africana no Brasil.',
-    'This story is not made only of code and calculus. In [[2024]], Nathan scored ((940)) on the essay of Enem, the national exam that opens the doors of Brazilian universities. The topic was valuing African heritage in Brazil.',
+    'Nem só de código e cálculo se faz a minha história. Em [[2024]], tirei ((940)) na redação do Enem, o exame nacional que abre as portas das universidades brasileiras. O tema foi a valorização da herança africana no Brasil.',
+    'My story is not made only of code and calculus. In [[2024]], I scored ((940)) on the essay of Enem, the national exam that opens the doors of Brazilian universities. The topic was valuing African heritage in Brazil.',
   ),
   score: 940,
   sheet: l('A redação', 'The essay, in Portuguese'),
@@ -228,7 +228,7 @@ export const enem = {
 
 export const github = {
   title: l('Projetos no GitHub', 'Projects on GitHub'),
-  intro: l('Código aberto, de um fogo em pixels à plataforma que continua o SisProva.', 'Open code, from a pixel fire to the platform that continues SisProva.'),
+  intro: l('Meu código é aberto, de um fogo em pixels à plataforma que continua o SisProva. Fique à vontade para explorar.', 'My code is open, from a pixel fire to the platform that continues SisProva. Feel free to explore.'),
   all: l('Ver todos no GitHub', 'See all on GitHub'),
   updated: l('Atualizado em', 'Updated in'),
 }
@@ -299,7 +299,7 @@ export interface Post {
 
 export const blog = {
   title: l('Caderno de pesquisa', 'Research notebook'),
-  intro: l('Estudos, código, reflexões e o andamento das admissões.', 'Studies, code, reflections and how admissions are going.'),
+  intro: l('Aqui divido com você meus estudos, código, reflexões e o andamento das admissões.', 'Here I share my studies, code, reflections and how admissions are going.'),
   filterLabel: l('Filtrar por tema', 'Filter by topic'),
   sample: l('Texto de exemplo', 'Sample text'),
   empty: l('Ainda não há publicações neste tema.', 'No posts on this topic yet.'),
@@ -393,8 +393,8 @@ export const instagram = {
   url: 'https://www.instagram.com/nathanpinaffi',
   bio: l('Cálculos, carros e nerdices', 'Calculus, cars and nerdy things'),
   intro: l(
-    'De vez em quando, Nathan posta vídeos de matemática, física e ciências. Siga para ver o próximo.',
-    'Every now and then, Nathan posts videos on math, physics and science. Follow him to catch the next one.',
+    'De vez em quando, posto vídeos de matemática, física e ciências. Me siga para ver o próximo.',
+    'Every now and then, I post videos on math, physics and science. Follow me to catch the next one.',
   ),
   /** Seguidores em 8 de dezembro de 2026. O site usa este número quando api/instagram.js não traz o atual. */
   followers: 1903,
@@ -433,8 +433,8 @@ export const reels: Reel[] = [
 
 export const footer = {
   place: l('Campinas, SP', 'Campinas, Brazil'),
-  now: l('Pesquisando Geometria Diferencial e Computação Quântica', 'Researching Differential Geometry and Quantum Computing'),
-  waiting: l('Aguardando admissões nos EUA', 'Awaiting US admissions'),
+  now: l('Estou pesquisando Geometria Diferencial e Computação Quântica', 'I’m researching Differential Geometry and Quantum Computing'),
+  waiting: l('E aguardando admissões nos EUA', 'And awaiting US admissions'),
 }
 
 export const links = [
