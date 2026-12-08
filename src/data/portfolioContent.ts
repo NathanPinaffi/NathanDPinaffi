@@ -396,6 +396,10 @@ export const instagram = {
     'De vez em quando, Nathan posta vídeos de matemática, física e ciências. Siga para ver o próximo.',
     'Every now and then, Nathan posts videos on math, physics and science. Follow him to catch the next one.',
   ),
+  /** Seguidores em 8 de dezembro de 2026. O site usa este número quando api/instagram.js não traz o atual. */
+  followers: 1903,
+  followersLabel: l('seguidores no Instagram', 'followers on Instagram'),
+  invite: l('só falta você!\nme segue lá', 'you are missing!\ncome follow me'),
   follow: l('Seguir no Instagram', 'Follow on Instagram'),
   watch: l('Assistir', 'Watch'),
   external: l('Abrir no Instagram', 'Open on Instagram'),

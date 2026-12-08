@@ -45,6 +45,7 @@ export function ChalkMark({ kind, children }: { kind: 'underline' | 'circle'; ch
 const ARROWS = {
   right: 'M2 30C22 8 52 4 88 18M74 6L89 18L72 27',
   left: 'M88 30C68 8 38 4 2 18M16 6L1 18L18 27',
+  down: 'M22 2C50 2 66 12 68 35M56 24L68 37L80 22',
   up: 'M70 36C40 36 22 26 18 4M8 16L18 3L30 14',
 }
 
@@ -65,7 +66,7 @@ export function ChalkNote({ text, arrow, size = 22, className = '' }: { text: st
   return (
     <div data-note className={`flex max-w-full min-w-0 items-center gap-3 text-[rgb(var(--chalk))] ${className}`}>
       <span className="sr-only">{text}</span>
-      <span aria-hidden="true" className="flex min-w-0 items-center gap-3">{arrow !== 'right' && line}{drawn}{arrow === 'right' && line}</span>
+      <span aria-hidden="true" className="flex min-w-0 items-center gap-3">{(arrow === 'left' || arrow === 'up') && line}{drawn}{(arrow === 'right' || arrow === 'down') && line}</span>
     </div>
   )
 }

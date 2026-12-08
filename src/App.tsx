@@ -20,8 +20,8 @@ export default function App() {
       <ContinuousCanvas />
       <Navbar />
       <NarrativeStream />
-      <ResearchBlog />
       <InstagramSection />
+      <ResearchBlog />
       <Footer />
       <MotionToggle />
       <Splash />

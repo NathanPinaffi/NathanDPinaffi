@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { motion } from 'framer-motion'
 import { enem, formulas, hero, milestonesIntro, sisprova, story, unicamp, type University } from '../data/portfolioContent'
 import { useLanguage } from '../lib/language'
 import { drawMarks, gsap, ScrollTrigger, prefersReducedMotion } from '../lib/motion'
@@ -15,6 +14,7 @@ import { Milestones } from './Milestones'
 import { PixelPortrait } from './PixelPortrait'
 import { PixelIcon, Tex, Words } from './Primitives'
 import { SisProvaScreens } from './SisProva'
+import { SprayLink } from './SprayLink'
 import { UnicampActivities, UnicampPhotos } from './Unicamp'
 import { FlightCard, Terminal, Universities } from './ScrollCards'
 
@@ -116,13 +116,12 @@ export function NarrativeStream() {
             <PixelIcon name="heart" className="w-16" />
           </div>
           <p className="mt-5 max-w-xs text-base leading-relaxed text-balance text-mist lg:mt-8 lg:text-lg">{t(hero.intro)}</p>
-          <motion.a
+          <SprayLink
             href="#projetos" onClick={(e) => { e.preventDefault(); scrollToId('projetos') }}
-            whileHover={{ x: 6 }} whileTap={{ scale: 0.97 }} transition={{ type: 'spring', stiffness: 400, damping: 22 }}
-            className="mt-6 inline-flex h-14 items-center gap-4 self-start bg-pixel px-8 font-pixel text-2xl tracking-wide text-obsidian uppercase lg:mt-8 lg:h-16 lg:px-10 lg:text-3xl"
+            className="mt-6 self-start lg:mt-8" inner="h-14 gap-4 px-8 text-2xl lg:h-16 lg:px-10 lg:text-3xl"
           >
             {t(hero.cta)} <span aria-hidden="true">&gt;</span>
-          </motion.a>
+          </SprayLink>
         </section>
 
         <section id="nathan" className={`${column} pt-[35svh] lg:pt-0`}>

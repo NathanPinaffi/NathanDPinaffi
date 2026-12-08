@@ -26,7 +26,7 @@ export function ResearchBlog() {
   const visible = posts.filter((p) => topic === 'all' || p.topic === topic)
 
   return (
-    <section id="news" data-scene="5" className="relative z-20 mx-auto min-h-svh max-w-[1440px] px-5 pt-32 pb-[20svh] sm:px-10 lg:px-16">
+    <section id="news" className="relative z-20 mx-auto min-h-svh max-w-[1440px] px-5 pt-32 pb-[20svh] sm:px-10 lg:px-16">
       <FloatingObjects items={[
         { die: true, x: '78%', y: '4%', size: 240, depth: 0.3 },
         { icon: 'floppy', x: '95%', y: '52%', size: 120, depth: 0.8, blur: 4, tone: 'text-pixel/60' },

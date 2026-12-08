@@ -37,12 +37,14 @@ São sempre as mesmas 48 linhas de 48 pontos. Cada cena em `scenes.ts` diz onde 
 
 As letras de giz foram traçadas a partir das fontes Caveat e Mynerve (licença SIL Open Font).
 
-## Brasões das universidades
+## Logos das universidades
 
-O cartão já reserva o espaço ao lado do nome. Coloque o arquivo oficial de cada uma em `public/logos/` e informe o caminho no campo `logo` de `universities`. Antes de publicar, confira a política de uso de marca de cada instituição.
+Ficam em `src/assets/logos/` e são ligados a cada uma no campo `logo` de `universities`. Sem logo, o cartão mostra o número da universidade no mapa.
+
+## Seguidores do Instagram
+
+O contador usa `instagram.followers`, em `portfolioContent.ts`. Para mostrar o número do momento, crie na Vercel a variável `INSTAGRAM_TOKEN` com o token da API do Instagram (só para contas profissionais, vale 60 dias). A função `api/instagram.js` consulta o Instagram uma vez por hora, e o token nunca chega ao navegador.
 
 ## Publicar
 
-**GitHub Pages:** envie o projeto para a branch `main` de um repositório e, em Settings > Pages, escolha "GitHub Actions" como origem. Cada novo envio publica o site sozinho (`.github/workflows/deploy.yml`). Em um repositório chamado `NathanPinaffi.github.io`, o endereço fica `https://nathanpinaffi.github.io`.
-
-**Vercel:** importe o mesmo repositório. A Vercel reconhece o Vite e usa `npm run build` e a pasta `dist`.
+A Vercel está ligada a este repositório: cada push na branch `main` publica o site em https://nathanpinaffi.vercel.app.
