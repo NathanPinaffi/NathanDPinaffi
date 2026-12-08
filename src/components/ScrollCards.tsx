@@ -95,15 +95,20 @@ export function Universities({ value, onChange }: { value: University | null; on
               <motion.button
                 type="button" aria-pressed={on} onClick={() => onChange(on ? null : u)}
                 whileHover={{ y: -4 }} whileTap={{ scale: 0.98 }} transition={{ type: 'spring', stiffness: 380, damping: 26 }}
-                className={`glass flex h-full min-h-24 w-full cursor-pointer flex-col items-start gap-x-4 gap-y-2 !rounded-2xl p-4 text-left sm:flex-row sm:items-center ${on ? 'outline-2 outline-pixel' : ''}`}
+                className={`glass flex h-full w-full cursor-pointer flex-col items-start gap-3 !rounded-2xl p-3 text-left ${on ? 'outline-2 outline-pixel' : ''}`}
               >
-                <span className="flex shrink-0 items-center gap-2">
-                  {u.logo && <img src={u.logo} alt="" className="h-12 w-10 object-contain" />}
-                  <span className={`flex items-center justify-center font-pixel leading-none ${u.logo ? 'h-6 w-6 text-lg' : 'h-9 w-9 text-2xl'} ${on ? 'bg-chalk text-obsidian' : 'bg-pixel text-obsidian'}`}>{i + 1}</span>
+                {/* Os logos são escuros e feitos para fundo claro, por isso a placa branca. */}
+                <span className={`flex h-24 w-full items-center justify-center rounded-xl px-3 py-2.5 ${u.logo ? 'bg-white' : 'bg-white/5'}`}>
+                  {u.logo
+                    ? <img src={u.logo} alt="" className="h-full w-full object-contain" />
+                    : <span className="font-pixel text-5xl leading-none text-pixel">{i + 1}</span>}
                 </span>
-                <span className="min-w-0">
-                  <span className="block font-display text-lg leading-tight font-medium sm:text-xl">{u.name}</span>
-                  <span className="mt-1 block text-sm leading-snug text-mist">{u.place}</span>
+                <span className="w-full min-w-0 px-1 pb-1">
+                  <span className="flex items-start gap-2 font-display text-[1.0625rem] leading-tight font-medium sm:gap-3 sm:text-xl">
+                    {u.logo && <span className={`flex h-6 w-6 shrink-0 items-center justify-center font-pixel text-lg leading-none text-obsidian ${on ? 'bg-chalk' : 'bg-pixel'}`}>{i + 1}</span>}
+                    {u.name}
+                  </span>
+                  <span className="mt-1.5 block text-sm leading-snug text-mist">{u.place}</span>
                 </span>
               </motion.button>
             </li>

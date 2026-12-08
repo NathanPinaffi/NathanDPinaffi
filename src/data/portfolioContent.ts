@@ -1,3 +1,10 @@
+import harvardLogo from '../assets/logos/harvard.webp'
+import yaleLogo from '../assets/logos/yale.webp'
+import amherstLogo from '../assets/logos/amherst.webp'
+import princetonLogo from '../assets/logos/princeton.webp'
+import brownLogo from '../assets/logos/brown.webp'
+import reedLogo from '../assets/logos/reed.webp'
+
 /**
  * Todo o texto do site vive aqui.
  *
@@ -41,6 +48,7 @@ export const story = {
       'At ((age 10)), that curiosity about the cosmos earned him [[a medal]] at the Brazilian Olympiad of Astronomy and Astronautics, the OBA.',
     ),
     note: l('Nathan criança', 'Nathan as a child'),
+    obaAlt: l('Logo da OBA, Olimpíada Brasileira de Astronomia e Astronáutica', 'Logo of OBA, the Brazilian Olympiad of Astronomy and Astronautics'),
   },
   systems: {
     title: l('Da pergunta ao sistema', 'From question to system'),
@@ -115,20 +123,20 @@ export interface University {
   /** Longitude e latitude do campus, para a rota no globo. */
   at: [number, number]
   /**
-   * Arquivo oficial do brasão, em public/logos/ (por exemplo 'logos/harvard.svg').
-   * Sem ele, o cartão mostra ao lado do nome o número da universidade no mapa.
+   * Logo oficial, importado de src/assets/logos/.
+   * Sem ele, o cartão mostra no lugar o número da universidade no mapa.
    */
   logo?: string
 }
 
 export const universities: University[] = [
-  { name: 'Harvard', place: 'Cambridge, Massachusetts', at: [-71.12, 42.37] },
+  { name: 'Harvard', place: 'Cambridge, Massachusetts', at: [-71.12, 42.37], logo: harvardLogo },
   { name: 'MIT', place: 'Cambridge, Massachusetts', at: [-71.09, 42.36] },
-  { name: 'Yale', place: 'New Haven, Connecticut', at: [-72.92, 41.32] },
-  { name: 'Amherst College', place: 'Amherst, Massachusetts', at: [-72.52, 42.37] },
-  { name: 'Princeton', place: 'Princeton, New Jersey', at: [-74.66, 40.34] },
-  { name: 'Brown', place: 'Providence, Rhode Island', at: [-71.4, 41.83] },
-  { name: 'Reed College', place: 'Portland, Oregon', at: [-122.63, 45.48] },
+  { name: 'Yale', place: 'New Haven, Connecticut', at: [-72.92, 41.32], logo: yaleLogo },
+  { name: 'Amherst College', place: 'Amherst, Massachusetts', at: [-72.52, 42.37], logo: amherstLogo },
+  { name: 'Princeton', place: 'Princeton, New Jersey', at: [-74.66, 40.34], logo: princetonLogo },
+  { name: 'Brown', place: 'Providence, Rhode Island', at: [-71.4, 41.83], logo: brownLogo },
+  { name: 'Reed College', place: 'Portland, Oregon', at: [-122.63, 45.48], logo: reedLogo },
   { name: 'Stetson', place: 'DeLand, Florida', at: [-81.3, 29.04] },
 ]
 

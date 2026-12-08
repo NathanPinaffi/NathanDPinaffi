@@ -5,6 +5,7 @@ import { useLanguage } from '../lib/language'
 import { drawMarks, gsap, ScrollTrigger, prefersReducedMotion } from '../lib/motion'
 import { scrollToId } from '../lib/smoothScroll'
 import blackHole from '../assets/buraco-negro.webp'
+import obaLogo from '../assets/logos/oba.webp'
 import { CampusMap } from './CampusMap'
 import { ChalkNote } from './Chalk'
 import { EnemResults, EnemSheet } from './EnemSheet'
@@ -131,7 +132,12 @@ export function NarrativeStream() {
             { icon: 'planet', x: '92%', y: '70%', size: 190, depth: 0.9, blur: 7, tone: 'text-pixel/50', mobile: true },
           ]} />
           <Beat><Title pixel>{t(story.origin.title)}</Title><Lead>{t(story.origin.first)}</Lead></Beat>
-          <Beat><PixelIcon name="medal" className="mb-8 w-20 text-pixel drop-shadow-[0_0_24px_rgb(58_189_73/0.6)]" /><Lead>{t(story.origin.second)}</Lead><ChalkNote text={t(story.origin.note)} size={30} arrow="right" className="mt-10 lg:justify-end" /></Beat>
+          <Beat>
+            <div className="mb-8 flex items-center gap-6">
+              <PixelIcon name="medal" className="w-20 shrink-0 text-pixel drop-shadow-[0_0_24px_rgb(58_189_73/0.6)]" />
+              <span className="rounded-2xl bg-white px-5 py-4"><img src={obaLogo} alt={t(story.origin.obaAlt)} width={751} height={400} className="h-auto w-40 sm:w-48" /></span>
+            </div>
+            <Lead>{t(story.origin.second)}</Lead><ChalkNote text={t(story.origin.note)} size={30} arrow="right" className="mt-10 lg:justify-end" /></Beat>
         </section>
       </div>
 
